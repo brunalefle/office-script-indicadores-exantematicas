@@ -1,8 +1,8 @@
-# 🧪 Script de Cálculo de Indicadores Epidemiológicos (`INDICADORES.ts`)
+# 🧪 Script de Cálculo de Indicadores das Doenças Exantemáticas
 
 ## 📌 Descrição
 
-Este script em **Office Script para Excel Online** automatiza o processamento de dados epidemiológicos relacionados a doenças exantemáticas e cobertura vacinal. Ele integra múltiplas fontes de dados e aplica filtros dinâmicos para gerar indicadores consolidados diretamente na planilha `Indicadores`.
+Este script em **Office Script para Excel Online** automatiza o processamento de dados epidemiológicos relacionados a doenças exantemáticas. Ele integra múltiplas fontes de dados e aplica filtros dinâmicos para gerar indicadores consolidados diretamente na planilha `Indicadores`.
 
 ---
 
@@ -14,14 +14,14 @@ Este script em **Office Script para Excel Online** automatiza o processamento de
 
 - **Filtros dinâmicos**:
   - Filtro por **intervalo de datas** ou **ano** (configurado na planilha `Indicadores`).
-  - Filtro horizontal por **CRS** (linhas `R2:AI3` da planilha `Indicadores`).
+  - Filtro por **CRS** (linhas `R2:AI3` da planilha `Indicadores`).
 
-- **Cálculo de indicadores exantemáticos**:
+- **Cálculo de indicadores**:
   - Total de notificações válidas.
   - Casos investigados em até 48h.
   - Coletas realizadas em até 30 dias após início dos sintomas.
   - Casos encerrados laboratorialmente.
-  - Investigações consideradas adequadas com base em 9 critérios clínicos e laboratoriais.
+  - Investigações consideradas adequadas com base em 9 critérios de preenchimento.
 
 - **Cálculo de cobertura vacinal**:
   - Média de cobertura vacinal por município.
@@ -45,22 +45,4 @@ Os resultados são escritos diretamente na planilha `Indicadores`:
 | `D20`  | Investigações adequadas |
 
 ---
-
-## 🧠 Requisitos Técnicos
-
-- Excel Online com suporte a **Office Scripts**.
-- Estrutura de planilhas esperada:
-  - `Indicadores`: contém filtros, parâmetros e células de saída.
-  - `SINAN`: base de notificações exantemáticas.
-  - `GAL`: dados laboratoriais complementares.
-  - `procv`: mapeamento de municípios para CRS.
-  - `COBERTURA VACINAL`: dados mensais de cobertura por município.
-- Cabeçalhos das planilhas devem estar corretamente nomeados conforme esperado pelo script.
-- Os dados devem estar organizados com cabeçalhos na primeira linha e valores a partir da segunda.
-
----
-
-## 🚀 Execução
-
-Este script deve ser colado e executado no editor de Office Scripts do Excel Online, com todas as planilhas mencionadas presentes e corretamente nomeadas.
 
